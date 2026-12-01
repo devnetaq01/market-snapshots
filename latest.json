@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-11-30T23:17:06Z",
+  "timestamp": "2026-12-01T11:56:04Z",
   "data": [
     {
       "symbol": "ETHUSDT",
-      "price": "1668.94"
+      "price": "1708.27"
     },
     {
       "symbol": "LDOUSDT",
-      "price": "0.240667"
+      "price": "0.24339"
     },
     {
       "symbol": "SUIUSDT",
-      "price": "0.669731"
+      "price": "0.681566"
     }
   ]
 }
